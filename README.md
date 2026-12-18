@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Yesuraj 👋
 
-<!--
-**Yesuraj-cloud/yesuraj-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Cloud & Backend Engineer
 
-Here are some ideas to get you started:
+I'm an MCA student interested in Cloud Computing, Backend Development, Networking and Infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm currently developing practical projects and building my technical skills through hands-on learning.
+
+## Technical Skills
+
+- **Cloud:** AWS, Microsoft Azure
+- **Operating Systems:** Linux
+- **Programming:** Python, Bash
+- **Backend:** Django, REST APIs
+- **Databases:** MySQL, PostgreSQL
+- **Configuration:** JSON, YAML
+- **Networking:** CCNA
+- **Version Control:** Git, GitHub
+
+## Current Project
+
+### NovaPay – Cloud-Based Financial Web Application
+
+A financial web application built using Python, Django, Django REST Framework and PostgreSQL, with a planned AWS cloud deployment.
+
+## Current Learning Goals
+
+- Backend API Development
+- AWS Cloud Architecture
+- Linux Administration
+- Networking Fundamentals
+- Git and GitHub Workflows
+
+## Career Goal
+
+To build a career in Cloud Engineering and Backend Development through continuous learning and practical project experience.
